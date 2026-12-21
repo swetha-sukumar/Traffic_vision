@@ -1,0 +1,6 @@
+{
+  "name": "TrafficVision",
+  "description": "Real-time traffic monitoring, vehicle counting, congestion detection, and time-series forecasting dashboard for urban junctions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
